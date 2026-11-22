@@ -1,0 +1,57 @@
+## v4-base: source: commit b73b9ea0d9f410cdec23cb86d94b4ce191f26ba5
+doctor: mode: {"is_legacy_manager_ui": true} (launched as: legacy)
+ok: menu
+ok: click=Custom Nodes Manager
+ok: wait=.cn-manager-grid .tg-body .tg-row
+ok: fill=.cn-manager-keywords=Manager
+ok: sleep=1500
+text[0]: ComfyUI Workspace Manager - Comfyspace
+text[1]: ComfyUI-Lora-Manager
+text[2]: ComfyUI Browser
+text[3]: Lora-Training-in-Comfy
+text[4]: ComfyUI-Apt_Preset
+text[5]: ComfyUI-Model-Manager
+text[6]: ComfyUI-Lotus
+text[7]: ComfyUI_PromptManager
+ok: text=.cn-manager-grid .tg-body .cn-pack-name
+shot: <verify-root-v4>/evidence/20261122T101225Z/01-search-01-manager.png
+ok: fill=.cn-manager-keywords=face
+ok: sleep=1500
+text[0]: SD-PPP
+text[1]: ComfyUI-RMBG
+text[2]: comfyui-reactor-node
+text[3]: MTB Nodes
+text[4]: Flow - Streamlined Way to ComfyUI
+text[5]: ComfyUI_tinyterraNodes
+ok: text=.cn-manager-grid .tg-body .cn-pack-name
+shot: <verify-root-v4>/evidence/20261122T101225Z/01-search-02-face.png
+ok: css=.cn-manager-grid .tg-header-item[data="title"]
+ok: sleep=800
+text[0]: a-person-mask-generator
+text[1]: AAA Metadata System
+text[2]: AlcAI Nodes for ComfyUI
+text[3]: Anime Character Segmentation node for comfyui
+text[4]: AQnodes for ComfyUI
+text[5]: Arc2Face ComfyUI Node Library
+ok: text=.cn-manager-grid .tg-body .cn-pack-name
+text[0]: Title
+ok: text=.cn-manager-grid .tg-header .tg-column-sorted
+shot: <verify-root-v4>/evidence/20261122T101225Z/01-search-03-face-title.png
+ok: fill=.cn-manager-keywords=
+ok: sleep=1500
+text[0]: ComfyUI-Light-N-Color
+text[1]: ComfyUI-Regex-Runner
+text[2]: 0x-jerry/Rembg Background Removal Node for ComfyUI
+text[3]: a-person-mask-generator
+text[4]: A2V Multi Image Composite
+text[5]: A3D ComfyUI Integration
+text[6]: A8R8 ComfyUI Nodes
+text[7]: AAA Metadata System
+ok: text=.cn-manager-grid .tg-body .cn-pack-name
+text[0]: Title
+ok: text=.cn-manager-grid .tg-header .tg-column-sorted
+shot: <verify-root-v4>/evidence/20261122T101225Z/01-search-04-cleared.png
+shot: <verify-root-v4>/evidence/20261122T101225Z/01-search-05-end.png
+requests the page sent: none
+exit code: 0
+evidence: <verify-root-v4>/evidence/20261122T101225Z

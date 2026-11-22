@@ -1,0 +1,61 @@
+## M: source: commit 00bf96740227b647ecdea81168080a618cb32840
+ok: menu
+ok: click=Custom Nodes Manager
+ok: wait=.cn-manager-grid .tg-body .tg-row
+ok: fill=.cn-manager-keywords=Manager
+ok: sleep=1500
+text[0]: Majoor Assets Manager
+text[1]: Advanced Model Manager
+text[2]: ComfyUI Lora Manager Web Frame
+text[3]: Bone-Studio Workflow Manager
+text[4]: Yeban Workflow Manager
+text[5]: CWK Checkpoints Preset Manager
+text[6]: Smart Prompt Manager
+text[7]: comfyui-model-manager-nodes
+text[8]: ComfyUI-Lora-Manager
+ok: text=.cn-manager-grid .tg-body .cn-pack-name
+shot: <verify-root>/evidence/20261122T100254Z/01-search-01-manager.png
+ok: fill=.cn-manager-keywords=face
+ok: sleep=1500
+text[0]: FaceFusion ComfyUI
+text[1]: ComfyUI-H3-FaceRefine
+text[2]: Facerestore CF (Code Former)
+text[3]: comfyui_face_parsing
+text[4]: ComfyUI_FaceShaper
+ok: text=.cn-manager-grid .tg-body .cn-pack-name
+shot: <verify-root>/evidence/20261122T100254Z/01-search-02-face.png
+ok: css=.cn-manager-grid .tg-header-item[data="title"]
+ok: sleep=800
+text[0]: a-person-mask-generator
+text[1]: AAA Metadata System
+text[2]: Advanced Model Manager
+text[3]: Anime Character Segmentation node for comfyui
+text[4]: AQnodes for ComfyUI
+text[5]: Arc2Face ComfyUI Node Library
+text[6]: Artfat Face Consistency
+ok: text=.cn-manager-grid .tg-body .cn-pack-name
+text[0]: Title
+ok: text=.cn-manager-grid .tg-header .tg-column-sorted
+shot: <verify-root>/evidence/20261122T100254Z/01-search-03-face-title.png
+ok: fill=.cn-manager-keywords=
+ok: sleep=1500
+text[0]: ComfyUI-Manager
+text[1]: ComfyUI-WanVideoWrapper
+text[2]: ComfyUI_IPAdapter_plus
+text[3]: ComfyUI-Copilot
+text[4]: FastVideo
+text[5]: ComfyUI's ControlNet Auxiliary Preprocessors
+text[6]: ComfyUI-LTXVideo
+text[7]: ComfyUI-GGUF
+text[8]: ComfyUI-3D-Pack
+ok: text=.cn-manager-grid .tg-body .cn-pack-name
+text[0]: Title
+ok: text=.cn-manager-grid .tg-header .tg-column-sorted
+shot: <verify-root>/evidence/20261122T100254Z/01-search-04-cleared.png
+shot: <verify-root>/evidence/20261122T100254Z/01-search-05-end.png
+requests the page sent:
+  POST /api/manager/component/loads 
+  POST /api/manager/component/loads 
+  POST /api/manager/component/loads 
+exit code: 0
+evidence: <verify-root>/evidence/20261122T100254Z
