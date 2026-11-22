@@ -1,4 +1,4 @@
-## v4-final: source: commit c62c5064989d4f9c47f18beb568909daee19f9b7
+## v4-final: source: commit c204df7469f5b6dc0653f27f79c42269337673ef
 doctor: mode: {"is_legacy_manager_ui": true} (launched as: legacy)
 ok: menu
 ok: click=Custom Nodes Manager
@@ -15,7 +15,7 @@ text[6]: ComfyUI-Lotus
 text[7]: ComfyUI Browser
 text[8]: ComfyUI Queue Manager
 ok: text=.cn-manager-grid .tg-body .cn-pack-name
-shot: <verify-root-v4>/evidence/20261122T111339Z/01-search-01-manager.png
+shot: <verify-root-v4>/evidence/20261122T223744Z/01-search-01-manager.png
 ok: fill=.cn-manager-keywords=face
 ok: sleep=1500
 text[0]: FaceFusion ComfyUI
@@ -23,7 +23,7 @@ text[1]: Facerestore CF (Code Former)
 text[2]: comfyui_face_parsing
 text[3]: ComfyUI_FaceShaper
 ok: text=.cn-manager-grid .tg-body .cn-pack-name
-shot: <verify-root-v4>/evidence/20261122T111339Z/01-search-02-face.png
+shot: <verify-root-v4>/evidence/20261122T223744Z/01-search-02-face.png
 ok: css=.cn-manager-grid .tg-header-item[data="title"]
 ok: sleep=800
 text[0]: a-person-mask-generator
@@ -35,7 +35,7 @@ text[5]: Arc2Face ComfyUI Node Library
 ok: text=.cn-manager-grid .tg-body .cn-pack-name
 text[0]: Title
 ok: text=.cn-manager-grid .tg-header .tg-column-sorted
-shot: <verify-root-v4>/evidence/20261122T111339Z/01-search-03-face-title.png
+shot: <verify-root-v4>/evidence/20261122T223744Z/01-search-03-face-title.png
 ok: fill=.cn-manager-keywords=
 ok: sleep=1500
 text[0]: ComfyUI-Light-N-Color
@@ -49,8 +49,8 @@ text[7]: AAA Metadata System
 ok: text=.cn-manager-grid .tg-body .cn-pack-name
 text[0]: Title
 ok: text=.cn-manager-grid .tg-header .tg-column-sorted
-shot: <verify-root-v4>/evidence/20261122T111339Z/01-search-04-cleared.png
-shot: <verify-root-v4>/evidence/20261122T111339Z/01-search-05-end.png
+shot: <verify-root-v4>/evidence/20261122T223744Z/01-search-04-cleared.png
+shot: <verify-root-v4>/evidence/20261122T223744Z/01-search-05-end.png
 requests the page sent: none
 exit code: 0
-evidence: <verify-root-v4>/evidence/20261122T111339Z
+evidence: <verify-root-v4>/evidence/20261122T223744Z

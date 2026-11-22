@@ -1,4 +1,4 @@
-## main-final: source: commit 9be7d1af42ec619964e401687aba40376cd83bf3
+## main-final: source: commit 4d26f02c9324bdfcda4431a8d615d99e87ff0c57
 ok: menu
 ok: click=Custom Nodes Manager
 ok: wait=.cn-manager-grid .tg-body .tg-row
@@ -14,7 +14,7 @@ text[6]: CWK Checkpoints Preset Manager
 text[7]: Smart Prompt Manager
 text[8]: comfyui-model-manager-nodes
 ok: text=.cn-manager-grid .tg-body .cn-pack-name
-shot: <verify-root>/evidence/20261122T111322Z/01-search-01-manager.png
+shot: <verify-root>/evidence/20261122T223729Z/01-search-01-manager.png
 ok: fill=.cn-manager-keywords=face
 ok: sleep=1500
 text[0]: FaceFusion ComfyUI
@@ -23,7 +23,7 @@ text[2]: Facerestore CF (Code Former)
 text[3]: comfyui_face_parsing
 text[4]: ComfyUI_FaceShaper
 ok: text=.cn-manager-grid .tg-body .cn-pack-name
-shot: <verify-root>/evidence/20261122T111322Z/01-search-02-face.png
+shot: <verify-root>/evidence/20261122T223729Z/01-search-02-face.png
 ok: css=.cn-manager-grid .tg-header-item[data="title"]
 ok: sleep=800
 text[0]: a-person-mask-generator
@@ -36,7 +36,7 @@ text[6]: Artfat Face Consistency
 ok: text=.cn-manager-grid .tg-body .cn-pack-name
 text[0]: Title
 ok: text=.cn-manager-grid .tg-header .tg-column-sorted
-shot: <verify-root>/evidence/20261122T111322Z/01-search-03-face-title.png
+shot: <verify-root>/evidence/20261122T223729Z/01-search-03-face-title.png
 ok: fill=.cn-manager-keywords=
 ok: sleep=1500
 text[0]: ComfyUI-Light-N-Color
@@ -51,11 +51,11 @@ text[8]: A5 Custom Nodes
 ok: text=.cn-manager-grid .tg-body .cn-pack-name
 text[0]: Title
 ok: text=.cn-manager-grid .tg-header .tg-column-sorted
-shot: <verify-root>/evidence/20261122T111322Z/01-search-04-cleared.png
-shot: <verify-root>/evidence/20261122T111322Z/01-search-05-end.png
+shot: <verify-root>/evidence/20261122T223729Z/01-search-04-cleared.png
+shot: <verify-root>/evidence/20261122T223729Z/01-search-05-end.png
 requests the page sent:
   POST /api/manager/component/loads 
   POST /api/manager/component/loads 
   POST /api/manager/component/loads 
 exit code: 0
-evidence: <verify-root>/evidence/20261122T111322Z
+evidence: <verify-root>/evidence/20261122T223729Z
